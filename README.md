@@ -61,9 +61,15 @@ Full remains the default for compatibility. Start with Contacts when you need a 
 
 Every run also exposes a structured `SUMMARY` and `ERRORS` record through Apify. Use `client.last_summary()` and `client.last_errors()` after a completed call.
 
+## Plan your first batch
+
+[Estimate match fees](https://apivault-labs.github.io/skip-trace-calculator/) · [n8n Cloud workflow](https://github.com/apivault-labs/n8n-nodes-apivault-skip-trace/tree/main/cloud) · [Make blueprint](https://github.com/apivault-labs/n8n-nodes-apivault-skip-trace/tree/main/make)
+
+For a remote MCP client, add `https://mcp.apify.com?tools=apivault_labs/skip-trace-people-finder` and sign in to Apify. Use your own account. Review each run and its cost before approval. Keep credentials out of prompts and shared workflow files.
+
 ## Pricing
 
-- **$6.50 per 1,000 delivered matched-person records**;
+- Per 1,000 delivered matches on Apify, Free costs $6, Bronze $5, Silver $4 and Gold or higher $3.
 - unmatched queries have no result charge;
 - the small Actor Start charge and Apify platform usage may still apply;
 - no subscription or per-seat fee.
